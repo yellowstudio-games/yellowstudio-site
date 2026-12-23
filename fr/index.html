@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Yellow Studio Games : studio indépendant de jeux mobiles</title>
+<meta name="description" content="Yellow Studio Games est un studio indépendant qui crée des jeux mobiles. Notre premier jeu est AquaNest, un aquarium dont on s’occupe quelques minutes par jour.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://yellowstudiogames.com/fr/"><link rel="alternate" hreflang="en" href="https://yellowstudiogames.com/"><link rel="alternate" hreflang="de" href="https://yellowstudiogames.com/de/"><link rel="alternate" hreflang="fr" href="https://yellowstudiogames.com/fr/"><link rel="alternate" hreflang="tr" href="https://yellowstudiogames.com/tr/"><link rel="alternate" hreflang="x-default" href="https://yellowstudiogames.com/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Yellow Studio Games"><meta property="og:title" content="Yellow Studio Games : studio indépendant de jeux mobiles"><meta property="og:description" content="Yellow Studio Games est un studio indépendant qui crée des jeux mobiles. Notre premier jeu est AquaNest, un aquarium dont on s’occupe quelques minutes par jour."><meta property="og:url" content="https://yellowstudiogames.com/fr/"><meta property="og:image" content="https://yellowstudiogames.com/img/share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="preload" href="../fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Montserrat;src:url(../fonts/montserrat-latin-ext-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+100-2AF,U+1E00-1EFF,U+20A0-20C0}
+@font-face{font-family:Montserrat;src:url(../fonts/montserrat-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0-FF,U+131,U+152-153,U+2000-206F,U+20AC}
+:root{color-scheme:dark;--yellow:#ffcc28;--black:#000;--white:#fff;--pad:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--black);color:var(--white);font:500 18px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,p,ul,dl,dd{margin:0;padding:0}ul{list-style:none}
+a{color:inherit;text-underline-offset:.22em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:4px;border-radius:2px}
+.skip{position:absolute;left:-999px;top:0;background:var(--yellow);color:#000;padding:10px 16px;z-index:9}.skip:focus{left:8px;top:8px}
+
+.top{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px var(--pad);font-size:16px;font-weight:600}
+.top ul{display:flex;gap:clamp(16px,3vw,36px)}
+.top a{display:block;padding:10px 0;text-decoration:none}.top a:hover{text-decoration:underline}
+.top select{font:inherit;color:inherit;background:#000;border:0;padding:10px 0;cursor:pointer}
+
+.sign{text-align:center;padding:clamp(72px,17vh,190px) var(--pad) clamp(80px,19vh,210px)}
+.sign img{display:block;width:min(100%,1040px);height:auto;margin:auto;filter:drop-shadow(0 0 14px rgb(255 178 20/.38))}
+
+.game{position:relative;display:flex;align-items:flex-end;min-height:clamp(620px,56vw,960px);padding:200px var(--pad) clamp(40px,5vw,72px);overflow:clip}
+.game video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.game::after{content:"";position:absolute;inset:0;background:linear-gradient(rgb(0 0 0/0) 22%,rgb(0 0 0/.62) 58%,rgb(0 0 0/.9) 100%);pointer-events:none}
+.game .in{position:relative;z-index:1;width:100%;max-width:1296px;margin:auto auto 0;display:flex;gap:clamp(24px,4vw,56px);align-items:flex-end}
+.pause{position:absolute;z-index:2;top:20px;right:var(--pad);width:48px;height:48px;border:0;border-radius:4px;background:#000;color:#fff;cursor:pointer;display:grid;place-items:center}
+.pause:hover{color:var(--yellow)}.pause svg{width:20px;height:20px;fill:currentColor}.pause .play,.pause.off .stop{display:none}.pause.off .play{display:block}
+.game img{display:block;flex:none;width:clamp(180px,20vw,270px);height:auto;border-radius:22%}
+.game h2{font-size:clamp(38px,5vw,68px);line-height:1.05;font-weight:700;letter-spacing:-.03em}
+.game p{margin-top:16px;max-width:34em}.game .status{font-weight:700}
+.go{display:inline-block;margin-top:28px;background:var(--yellow);color:#000;font-weight:700;padding:15px 28px;border-radius:4px;text-decoration:none}
+.go:hover{background:#fff}.go:focus-visible{outline-color:#fff}
+
+.studio{background:var(--yellow);color:#000;padding:clamp(80px,12vw,168px) var(--pad)}
+.studio .in,.contact .in,.foot{max-width:1296px;margin:auto}
+.studio h2{font-size:clamp(38px,7.2vw,104px);line-height:1.02;font-weight:700;letter-spacing:-.035em;max-width:13ch;text-wrap:balance}
+.studio .say{display:grid;grid-template-columns:1fr 1fr;gap:28px clamp(32px,6vw,96px);margin-top:clamp(40px,6vw,80px);font-size:clamp(18px,1.6vw,21px)}
+.studio .say p{max-width:36em}
+.studio :focus-visible{outline-color:#000}
+
+.contact{padding:clamp(80px,10vw,144px) var(--pad)}
+.contact .in{display:grid;grid-template-columns:5fr 7fr;gap:40px clamp(32px,6vw,96px)}
+.contact h2{font-size:clamp(34px,4.4vw,60px);line-height:1.05;font-weight:700;letter-spacing:-.03em}
+.contact dd{margin-bottom:32px}
+.contact dd a{color:var(--yellow);font-weight:600;font-size:clamp(19px,2.3vw,30px);overflow-wrap:anywhere}
+.contact dd ul{display:flex;flex-wrap:wrap;gap:4px clamp(18px,2.4vw,28px)}
+.contact dd li a{display:block;padding:6px 0;font-size:18px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 32px;padding-bottom:40px;font-size:15px}
+.wrapf{padding:0 var(--pad)}
+.foot a{display:inline-block;padding:6px 0}
+@media (max-width:760px){.studio .say,.contact .in{grid-template-columns:1fr}.top{padding-block:12px}.game{min-height:760px}.game .in{flex-direction:column;align-items:flex-start}.game img{width:112px}body{font-size:17px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Yellow Studio Games", "url": "https://yellowstudiogames.com/", "logo": "https://yellowstudiogames.com/img/icon-512.png", "email": "info@yellowstudiogames.com", "description": "Yellow Studio Games est un studio indépendant qui crée des jeux mobiles. Notre premier jeu est AquaNest, un aquarium dont on s’occupe quelques minutes par jour.", "brand": {"@type": "Brand", "name": "AquaNest", "url": "https://aquanestgame.com/"}}</script>
+</head>
+<body>
+<a class="skip" href="#studio">Aller au contenu</a>
+<header class="top"><nav><ul><li><a href="#studio">Studio</a></li><li><a href="#games">Jeux</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<select id="lang" aria-label="Langue"><option value="../">English</option><option value="../de/">Deutsch</option><option value="../fr/" selected>Français</option><option value="../tr/">Türkçe</option></select></header>
+<main>
+<div class="sign"><h1><img src="../img/logo.svg" width="1853" height="284" alt="Yellow Studio Games"></h1></div>
+<section class="studio" id="studio"><div class="in"><h2>Nous créons de petits mondes dont on prend soin.</h2><div class="say"><p>Yellow Studio Games est un studio indépendant. Nous faisons des jeux qu’on ouvre quelques minutes, où l’on fait quelque chose de bien, puis qu’on repose.</p><p>AquaNest, un aquarium d’eau douce sur téléphone, est notre premier jeu. D’autres suivront.</p></div></div></section>
+<section class="game" id="games"><video muted loop playsinline preload="none" poster="../img/aquanest-poster.jpg" data-large="../video/aquanest.mp4" data-small="../video/aquanest-s.mp4" aria-hidden="true" tabindex="-1"></video>
+<button class="pause" type="button" data-pause="Mettre la vidéo en pause" data-play="Lire la vidéo"><svg class="stop" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2h4v16H4zM12 2h4v16h-4z"/></svg><svg class="play" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2l14 8-14 8z"/></svg></button>
+<div class="in"><img src="../img/aquanest.webp" width="512" height="512" alt=""><div><h2>AquaNest</h2><p>Un aquarium qui a besoin de vous. Nourrissez les poissons, gardez l’eau propre et regardez grandir 56 espèces réelles.</p><p class="status">Gratuit. Bientôt sur l’App Store et Google Play.</p><a class="go" href="https://aquanestgame.com/fr/">Voir aquanestgame.com</a></div></div></section>
+<section class="contact" id="contact"><div class="in"><h2>Écrivez-nous</h2><dl>
+<dt>Aide pour AquaNest</dt><dd><a href="mailto:support@aquanestgame.com">support@aquanestgame.com</a></dd>
+<dt>Presse, partenariats et tout le reste</dt><dd><a href="mailto:info@yellowstudiogames.com">info@yellowstudiogames.com</a></dd>
+<dt>Suivre AquaNest</dt><dd><ul><li><a href="https://www.instagram.com/aquanestgame">Instagram</a></li><li><a href="https://www.tiktok.com/@aquanestgame">TikTok</a></li><li><a href="https://www.youtube.com/@aquanestgame">YouTube</a></li><li><a href="https://x.com/aquanestgame">X</a></li></ul></dd>
+</dl></div></section>
+</main>
+<div class="wrapf"><footer class="foot"><span>© 2026 Yellow Studio Games</span><a href="https://sites.google.com/view/aquanest-privacy-policy/ana-sayfa">Confidentialité d’AquaNest</a></footer></div>
+<script src="../site.js" defer></script>
+</body>
+</html>
